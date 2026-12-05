@@ -50,7 +50,7 @@ Validate any IBAN and retrieve associated bank details. Returns the BIC/SWIFT co
 
 | Parameter | In | Type | Required | Description |
 |---|---|---|---|---|
-| `query` | query | string | ✅ | The IBAN to validate (e.g. FR7630006000011234567890189). |
+| `query` | query | string | ✅ | IBAN to validate, without spaces. |
 
 ### Python example
 
