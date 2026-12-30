@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.veille.io"><img src="images/banner.png" alt="IBAN Validation API by Veille" width="100%"></a>
+  <a href="https://www.veille.io?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=iban-validation-api"><img src="images/banner.png" alt="IBAN Validation API by Veille" width="100%"></a>
 </p>
 
 # IBAN Validation API
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Veille-Get%20an%20API%20key-111827)](https://app.veille.io/register) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://app.veille.io/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Veille-Get%20an%20API%20key-111827)](https://app.veille.io/register?utm_source=github&utm_medium=referral&utm_campaign=iban-validation-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://app.veille.io/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Veille IBAN Validation API** validates IBANs so payouts, direct debits and invoices use correct bank details.
 
@@ -30,7 +30,7 @@ Use it in payout flows, SEPA direct debit setup and supplier onboarding.
 
 ## How it works
 
-1. **Create a Veille account** and copy your API key from the [dashboard](https://app.veille.io/register).
+1. **Create a Veille account** and copy your API key from the [dashboard](https://app.veille.io/register?utm_source=github&utm_medium=referral&utm_campaign=iban-validation-api).
 2. **Call `https://api.veille.io`** with the header `x-api-key: YOUR_API_KEY`.
 3. **Use the result** in your app — no infrastructure to run.
 
@@ -176,11 +176,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-Create an account on [Veille](https://app.veille.io/register), copy your API key and send it in the `x-api-key` header of every request to `https://api.veille.io`.
+Create an account on [Veille](https://app.veille.io/register?utm_source=github&utm_medium=referral&utm_campaign=iban-validation-api), copy your API key and send it in the `x-api-key` header of every request to `https://api.veille.io`.
 
 ### How much does a request cost?
 
-Credits per call: `/v1/vat/iban` **1**. See [Veille pricing](https://www.veille.io/pricing).
+Credits per call: `/v1/vat/iban` **1**. See [Veille pricing](https://www.veille.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=iban-validation-api).
 
 ### Which languages are supported?
 
@@ -216,17 +216,17 @@ Use Veille from your own language with a typed client:
 
 - 💬 Join the [Discord](https://discord.gg/CFj3ph8aHU) to ask questions and share what you build.
 - 📚 Read the [API reference](https://app.veille.io/openapi).
-- 🔑 [Get your API key](https://app.veille.io/register).
+- 🔑 [Get your API key](https://app.veille.io/register?utm_source=github&utm_medium=referral&utm_campaign=iban-validation-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.veille.io">
+  <a href="https://www.veille.io?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=iban-validation-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Veille" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.veille.io">Veille</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://www.veille.io?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=iban-validation-api">Veille</a>. Examples are released under the MIT license.</sub>
 </p>
